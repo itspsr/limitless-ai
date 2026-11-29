@@ -2,6 +2,8 @@
 
 # LimitLess AI — self-hosted AI router
 
+[Project overview](https://itspsr.github.io/work/limitless-ai.html)
+
 [![MIT license](docs/images/badges/license.svg)](LICENSE) [![CI status on GitHub Actions](docs/images/badges/ci.svg)](https://github.com/itspsr/limitless-ai/actions/workflows/ci.yml) [![GitHub stars](docs/images/badges/stars.svg)](https://github.com/itspsr/limitless-ai/stargazers) [![Pull requests welcome](docs/images/badges/prs.svg)](CONTRIBUTING.md) [![Self-hostable](docs/images/badges/hosting.svg)](#docker-self-host)
 
 **LimitLess AI** is a free, open-source AI router and research workspace. Connect Gemini, Groq, OpenRouter, and other providers with your own API keys. When a provider reaches its rate limit, LimitLess AI continues the chat on the next provider with the full conversation history.
